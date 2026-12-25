@@ -56,6 +56,7 @@ Calculate the intrinsic metal value of coins, jewelry, and scrap.
 - [MetalMetric Scrap Gold Calculator](https://metalmetric.com/melt/scrap-gold-calculator) — Calculates scrap gold value by karat (10K–24K) against live spot price with refiner payout estimates.
 - [MetalMetric Junk Silver Calculator](https://metalmetric.com/melt/junk-silver-calculator) — Pre-1965 US silver coin melt values using the 715 oz dealer standard. Covers dimes, quarters, halves, and dollars.
 - [CoinApps Melt Value](https://www.coinapps.com/silver/coin/calculator/) — Silver and gold coin melt value calculator.
+- [Coin Melt Value Guides (z-ax.com)](https://z-ax.com/coincollection/coin-values/) - Free melt calculators for about 120 US and world silver and gold coins (Morgan dollar, Mercury dime, sovereign, Vreneli, Krugerrand...), each with weight, fineness, pure metal content and a value table by spot price. Nothing is stored or sent.
 - [NGC Coin Explorer](https://www.ngccoin.com/coin-explorer/) — Numismatic values and specifications for graded coins.
 - [PCGS CoinFacts](https://www.pcgs.com/coinfacts) — Coin values, population data, and auction records.
 
